@@ -1,0 +1,6 @@
+{
+  "name": "SHALLY – AI Creative Studio",
+  "description": "An intelligent AI creative design studio for visual analysis, color curation, background art direction, and composition refinement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
