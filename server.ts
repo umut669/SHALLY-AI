@@ -634,3 +634,6 @@ startServer().catch((err) => {
   console.error('Failed to start SHALLY server:', err);
   process.exit(1);
 });
+gradeMood: {
+  type: Type.STRING,
+  enum: ['neutral', 'warm', 'cool', 'high-contrast', 'muted'],
